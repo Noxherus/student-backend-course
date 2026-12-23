@@ -14,6 +14,7 @@
 
 1. [Лабораторная работа №1 — Настройка среды разработки и первый HTTP-сервер](lab1-first-http-server/README.md)
 2. [Лабораторная работа №2 — HTTP-методы и CRUD REST API](lab2-http-methods/README.md)
+3. [Лабораторная работа №3 — Маршрутизация, параметры пути и query-параметры](lab3-routing-params/README.md)
 
 ## Структура репозитория
 
